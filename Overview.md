@@ -42,8 +42,6 @@ element->SetLocalPosition(x, y, z);  // Offset from parent
 Containers override child positions based on their layout algorithm. Manual positioning is typically only needed for direct children of Root.
 You can, for example, rotate or position the root menu and have all its children move or rotate as one, keeping their relative layouts.
 
-See [[Coordinate System]] for axis definitions.
-
 ## Pitfalls
 
 ### IDs Must Be Globally Unique

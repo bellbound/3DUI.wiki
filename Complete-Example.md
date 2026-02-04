@@ -144,4 +144,3 @@ Items are automatically arranged by the grid. Each element needs `facingMode` se
 - [[Getting Started]] - Initial setup
 - [[RowGrid]] - Grid configuration details
 - [[Input Events]] - Event handling reference
-- [[Coordinate System]] - Understanding positions

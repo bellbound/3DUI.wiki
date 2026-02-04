@@ -61,4 +61,3 @@ See [[Root Container Positioning]] for detailed placement patterns.
 
 - Learn about available [[Containers Overview|container types]]
 - See a [[Complete Example]] of an inventory grid
-- Understand the [[Coordinate System]]

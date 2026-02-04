@@ -26,5 +26,4 @@
 - [[Root Container Positioning]]
 
 ### Reference
-- [[Coordinate System]]
 - [[Text Fonts and Language Support]]

@@ -145,5 +145,4 @@ Every menu that the player can interact with at hand range should include this o
 ## See Also
 
 - [[Input Events]] — Handling hover, grab, and activate events
-- [[Coordinate System]] — Axis definitions for `SetLocalPosition`
 - [[Overview]] — Node hierarchy basics
