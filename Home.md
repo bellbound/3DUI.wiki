@@ -4,37 +4,25 @@ Welcome to the 3DUI library documentation. This library provides containers that
 
 ## What can I build with this?
 
-This library is well suited for everything that can be built using a composition floating icons or meshes. 
+This library is well suited for everything that can be built using a composition of floating icons or meshes.
 
-Some examples that 3DUI would be well suited for:
-- Wheel menus attached the the player's hand
-- A skill tree placed in the world where the player can choose which skill to level
-- A motion controlled flying sword 
-- Giving npcs a sims plumbob
-- Selecting from hundreds of options using the scrolling menu
+### ✅ Examples 3DUI is well suited for
 
-Some examples that 3DUI would not be well suited for by itself:
-- Creating complex text based layouts: While Text is supported & can be positioned just like any other element, it would likely be difficult to layout properly
-- Anything with more than 50-100 elements shown at the same time (not a hard limit, but going over might push the engines limits)
-- Rendering lines
+| Use Case | Description |
+|----------|-------------|
+| Wheel menus | Menus attached to the player's hand |
+| Skill trees | Placed in the world where the player can choose which skill to level |
+| Motion-controlled objects | A flying sword controlled by hand movement |
+| NPC indicators | Eg. Giving NPCs a Sims-style plumbob |
+| Scrollable lists | Selecting from hundreds of options using the scrolling menu |
 
-## Examples
-### Player attached menu
-> Shows the HalfWheel container (top part) combined with manually layed out element for the buttons below. 
->
->The tooltip on the hand automatically shows when the hand is in interaction range & you have set `tooltip` on the respective element
->
-> ![](images/menu-example.jpg)
+### ⚠️ Not Well Suited For
 
-### Using Elements without interactivity 
-> You can also position projectiles anywhere and only use the arbitrary mesh rendering & positioning without hand interactivity (the red sphere is a 3DUI element)
-> 
-> ![](images/controlled-projectile.gif)
-
-### Scrolling
-> Rendering arbitrary meshes in a ScrollWheel container, letting the user grab & drag to scroll through the items
->
-> ![](images/scroll.gif)
+| Use Case | Why |
+|----------|-----|
+| Complex text layouts | Text is supported and can be positioned like any other element, but precise text-heavy layouts would be difficult |
+| 50–100+ simultaneous elements | Not a hard limit, but going higher may push the engine's limits |
+| Rendering lines | No line-drawing primitives available |
 
 ## Quick Links
 
@@ -42,42 +30,49 @@ Some examples that 3DUI would not be well suited for by itself:
 - **[[Getting Started]]** - Initialize the API and create your first UI
 - **[[Complete Example]]** - Full working inventory grid
 
+## Examples
+
+### Player-Attached Menu
+
+Uses the `HalfWheel` container (top arc) combined with manually laid out elements for the buttons below. The tooltip on the hand automatically appears when in interaction range if you've set `tooltip` on the element.
+
+<img src="images/menu-example.jpg" width="256">
+
+---
+
+### Non-Interactive Elements
+
+You can position projectiles anywhere and use only the mesh rendering and positioning — no hand interactivity required. The red sphere below is a 3DUI element.
+
+<img src="images/controlled-projectile.gif" width="256">
+
+---
+
+### Scrolling
+
+Renders arbitrary meshes in a `ScrollWheel` container. The user grabs and drags to scroll through items.
+
+<img src="images/scroll.gif" width="256">
+
+
 ## Actor Menu
 
 The [[Actor Menu]] system provides a shared "grab NPC + press trigger" interaction pattern. Multiple mods can register elements that appear when users interact with NPCs, with automatic disambiguation when multiple mods are eligible.
 
-## Container Documentation
 
-| Container | Description |
-|-----------|-------------|
-| [[ColumnGrid]] | Column-major grid with horizontal scrolling |
-| [[RowGrid]] | Row-major grid with vertical scrolling |
+## How It Works Under The Hood
 
-See [[Container Reference]] for all layout types.
+Heavily inspired by shizof's SpellWheel mod. All rendered 3DUI elements are projectiles (like arrows or fireballs) for which we control the position, speed, and model.
 
-## Layout & Interaction
-
-- **[[Fill Direction and Origin]]** - Control item ordering and anchor points
-- **[[Scrolling]]** - How scroll interaction works
-- **[[Event System]]** - Handle user interactions
-- **[[Coordinate System]]** - Understanding Skyrim's coordinate space
-
-## Features
-
-- **Automatic Layout**: Containers handle positioning of child elements
-- **VR Interaction**: Built-in hover, grab, and scroll support
-- **Flexible Anchoring**: Attach UIs to hands, head, or world positions
-- **Event System**: Callbacks for hover, activate, and grab events
-
-## How It Works
-
-Heavily inspired by shizof's SpellWheel mod. The 3D elements are projectiles (like arrows or fireballs) for which we control the position, speed, and model.
+Text is a single projectile rendering a mesh, to which we dynamically add submeshes for each character.  
 
 ## Limitations
 
-- **200 unique meshes** max across all mods combined (overflow handled gracefully)
+- **200 unique meshes** max visible at the same time across all mods combined (overflow handled gracefully)
 - **50-100 projectiles** recommended limit per scene—more is possible but performance on weaker machines needs testing
 - **Scrollable containers** have no practical limit since only visible items are rendered (tested with 500+ items)
+- **Possibly incompatible with Projectile Modifying mods** SKSE mods that modify all projectiles on the engine level might be incompatible
+- **Texture dimensions need to be powers of 2** If you render textures on elements, make sure their dimensions are powers of two, otherwise you will crash when the texture loads on menu open
 
 ## Mods Using This Library
 

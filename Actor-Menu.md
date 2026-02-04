@@ -192,5 +192,5 @@ void OnSKSEUnload() {
 ## See Also
 
 - [[Getting Started]] - Initialize the main 3DUI API
-- [[Event System]] - Handle VR interactions in custom menus
+- [[Input Events]] - Handle VR interactions in custom menus
 - [[Overview]] - Node hierarchy for building menus

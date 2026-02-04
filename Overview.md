@@ -26,7 +26,8 @@ Root (anchored to HMD/Hand)
 ```
 
 - **Root** is always the top. Create with `CreateRoot()`, attach children with `AddChild()`.
-- **Containers** auto-arrange their children based on layout type.
+- **Containers** let you position Elements and Text in their local coordinate system
+- **Special Containers** such as ScrollWheel or RowGrid handle local positioning of their child Elements for like scrolling & predefined layouting
 - **Elements** and **Text** are leaf nodes—they display content but cannot have children.
 
 ## Positioning
@@ -72,4 +73,4 @@ If you need the same visual in multiple places, create separate Element instance
 
 - [[Getting Started]] - Initialize the API
 - [[Container Reference]] - Available layout types
-- [[Event System]] - Handle user interaction
+- [[Input Events]] - Handle user interaction
