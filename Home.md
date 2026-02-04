@@ -1,6 +1,6 @@
 # 3DUI API Guide
 
-Welcome to the 3DUI library documentation. This library provides containers that automatically arrange child elements with support for VR interaction (hover, grab, scroll) for creating 3D floating UIs in Skyrim VR.
+Welcome to the 3DUI library documentation. This is a library for creating 3D floating UIs for Skyrim VR with automatic layout, VR interaction (hover, grab, scroll), and flexible anchoring.
 
 ## What can I build with this?
 
