@@ -2,6 +2,28 @@
 
 Welcome to the 3DUI library documentation. This library provides containers that automatically arrange child elements with support for VR interaction (hover, grab, scroll) for creating 3D floating UIs in Skyrim VR.
 
+## What can I build with this?
+
+This library is well suited for everything that can be built using a composition floating icons or meshes. 
+
+Some examples that 3DUI would be well suited for:
+- Wheel menus attached the the player's hand
+- A skill tree placed in the world where the player can choose which skill to level
+- A motion controlled flying sword 
+- Giving npcs a sims plumbob
+- Selecting from hundreds of options using the scrolling menu
+
+Some examples that 3DUI would not be well suited for:
+- Creating complex text based layouts: While Text is supported & can be positioned just like any other element, it would likely be difficult to layout properly
+- Anything with more than 50-100 elements shown at the same time (not a hard limit, but going over might push the engines limits)
+
+## Examples
+A wheel menu
+![](images/controlled-projectile.gif)
+
+You can also position it anywhere and only use the arbitrary mesh rendering without hand interactivity
+![](images/controlled-projectile.gif)
+
 ## Quick Links
 
 - **[[Overview]]** - Node types and hierarchy basics
