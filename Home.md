@@ -13,16 +13,28 @@ Some examples that 3DUI would be well suited for:
 - Giving npcs a sims plumbob
 - Selecting from hundreds of options using the scrolling menu
 
-Some examples that 3DUI would not be well suited for:
+Some examples that 3DUI would not be well suited for by itself:
 - Creating complex text based layouts: While Text is supported & can be positioned just like any other element, it would likely be difficult to layout properly
 - Anything with more than 50-100 elements shown at the same time (not a hard limit, but going over might push the engines limits)
+- Rendering lines
 
 ## Examples
-A wheel menu
-![](images/controlled-projectile.gif)
+### Player attached menu
+> Shows the HalfWheel container (top part) combined with manually layed out element for the buttons below. 
+>
+>The tooltip on the hand automatically shows when the hand is in interaction range & you have set `tooltip` on the respective element
+>
+> ![](images/menu-example.jpg)
 
-You can also position it anywhere and only use the arbitrary mesh rendering without hand interactivity
-![](images/controlled-projectile.gif)
+### Using Elements without interactivity 
+> You can also position projectiles anywhere and only use the arbitrary mesh rendering & positioning without hand interactivity (the red sphere is a 3DUI element)
+> 
+> ![](images/controlled-projectile.gif)
+
+### Scrolling
+> Rendering arbitrary meshes in a ScrollWheel container, letting the user grab & drag to scroll through the items
+>
+> ![](images/scroll.gif)
 
 ## Quick Links
 
