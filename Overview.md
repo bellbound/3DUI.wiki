@@ -7,7 +7,7 @@
 | Type | Purpose | Can Have Children |
 |------|---------|-------------------|
 | **Root** | Top-level container with VR interaction | Yes |
-| **Container** | Arranges children in layouts (grids, wheels) | Yes |
+| **Container** | Arranges children  | Yes |
 | **Element** | Visual item (3D model or texture icon) | No |
 | **Text** | Floating text display | No |
 
@@ -22,6 +22,7 @@ Root (anchored to HMD/Hand)
  ├── Container (RowGrid)
  │    ├── Element (item_1)
  │    └── Element (item_2)
+ ├── Element (my_mod_orb)
  └── Text (status_text)
 ```
 
@@ -39,6 +40,7 @@ element->SetLocalPosition(x, y, z);  // Offset from parent
 ```
 
 Containers override child positions based on their layout algorithm. Manual positioning is typically only needed for direct children of Root.
+You can, for example, rotate or position the root menu and have all its children move or rotate as one, keeping their relative layouts.
 
 See [[Coordinate System]] for axis definitions.
 
