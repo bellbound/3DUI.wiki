@@ -22,6 +22,7 @@
 
 ### User Interaction
 - [[Input Events]]
+- [[Menu Navigation]]
 - [[Scrolling]]
 - [[Root Container Positioning]]
 
