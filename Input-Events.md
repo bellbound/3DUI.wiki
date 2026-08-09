@@ -10,7 +10,7 @@ Register a callback in your RootConfig:
 P3DUI::RootConfig config = P3DUI::RootConfig::Default("my_menu", "MyMod");
 config.eventCallback = &MyEventHandler;
 
-auto* root = api->CreateRoot(config);
+auto* root = api->GetOrCreateRoot(config);
 ```
 
 ## Callback Signature

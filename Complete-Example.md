@@ -32,7 +32,7 @@ void CreateInventoryUI(P3DUI::Interface001* api) {
     rootCfg.activationButtonMask = vr::ButtonMaskFromId(vr::k_EButton_SteamVR_Trigger);
     rootCfg.grabButtonMask = vr::ButtonMaskFromId(vr::k_EButton_Grip);
 
-    auto* root = api->CreateRoot(rootCfg);
+    auto* root = api->GetOrCreateRoot(rootCfg);
 
     // Anchor to left hand, face the player, position slightly above hand
     root->SetVRAnchor(P3DUI::VRAnchorType::LeftHand);
@@ -91,7 +91,7 @@ rootCfg.interactive = true;
 rootCfg.eventCallback = &OnInventoryEvent;
 rootCfg.activationButtonMask = vr::ButtonMaskFromId(vr::k_EButton_SteamVR_Trigger);
 rootCfg.grabButtonMask = vr::ButtonMaskFromId(vr::k_EButton_Grip);
-auto* root = api->CreateRoot(rootCfg);
+auto* root = api->GetOrCreateRoot(rootCfg);
 root->SetVRAnchor(P3DUI::VRAnchorType::LeftHand);
 root->SetFacingMode(P3DUI::FacingMode::Full);
 root->SetLocalPosition(0.0f, 0.0f, 5.0f);

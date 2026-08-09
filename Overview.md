@@ -26,7 +26,7 @@ Root (anchored to HMD/Hand)
  └── Text (status_text)
 ```
 
-- **Root** is always the top. Create with `CreateRoot()`, attach children with `AddChild()`.
+- **Root** is always the top. Create with `GetOrCreateRoot()`, attach children with `AddChild()`.
 - **Containers** let you position Elements and Text in their local coordinate system
 - **Special Containers** such as ScrollWheel or RowGrid handle local positioning of their child Elements for like scrolling & predefined layouting
 - **Elements** and **Text** are leaf nodes—they display content but cannot have children.

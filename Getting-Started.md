@@ -32,7 +32,7 @@ Once you have the interface, you can create UI elements:
 
 ```cpp
 void CreateSimpleUI() {
-    auto* root = ui->CreateRoot(P3DUI::RootConfig::Default("my-root", "MyMod"));
+    auto* root = ui->GetOrCreateRoot(P3DUI::RootConfig::Default("my-root", "MyMod"));
 
     // Center orb — acts as grab handle and neutral center point
     P3DUI::ElementConfig orbCfg = P3DUI::ElementConfig::Default("my_center_orb");

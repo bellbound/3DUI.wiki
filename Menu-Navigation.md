@@ -54,7 +54,7 @@ bool MyMenu::CreateMenu() {
     rootCfg.interactive = true;
     rootCfg.eventCallback = &MyMenu::OnEvent;
     rootCfg.activationButtonMask = vr::ButtonMaskFromId(vr::k_EButton_SteamVR_Trigger);
-    m_root = m_api->CreateRoot(rootCfg);
+    m_root = m_api->GetOrCreateRoot(rootCfg);
 
     // Grid for dynamic content
     P3DUI::RowGridConfig gridCfg = P3DUI::RowGridConfig::Default("content_grid");
